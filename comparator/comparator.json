@@ -1,0 +1,31 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FrdBallisticity",
+  "definition_names": [],
+  "theorem_names": [
+    "FrdBallisticity.remark_1_4_parameters",
+    "FrdBallisticity.thm_1_2_from_thm_1_1",
+    "FrdBallisticity.eq_2_9_overshoot_tail",
+    "FrdBallisticity.prop_2_5_speed",
+    "FrdBallisticity.prop_2_5_speed_from_tail",
+    "FrdBallisticity.thm_1_3_moments_from_tails",
+    "FrdBallisticity.thm_1_3_covariance_pos",
+    "FrdBallisticity.thm_1_3_slab_exit",
+    "FrdBallisticity.thm_1_3_slab_exit_iid",
+    "FrdBallisticity.eq_2_5_inverse_moment",
+    "FrdBallisticity.eq_3_6_mean_width",
+    "FrdBallisticity.prop_8_6_two_tail",
+    "FrdBallisticity.eq_8_10_tail_cut",
+    "FrdBallisticity.eq_8_4_event_test",
+    "FrdBallisticity.lemma_8_2_window_entropy",
+    "FrdBallisticity.lemma_8_2_fresh_field",
+    "FrdBallisticity.lemma_8_2_occupation",
+    "FrdBallisticity.prop_8_6_no_growth"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
