@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+cff-version: "v2"
 message: "If you use the Lean 4 companion in this repository, please cite the accompanying manuscript below."
 title: "The Ballisticity Conjecture Holds for Finite-Range-Dependent Random Walks in Random Environments (Lean 4 Companion)"
 type: software
@@ -6,8 +6,8 @@ authors:
   - family-names: "Goel"
     given-names: "Dave"
     orcid: "https://orcid.org/0009-0008-7568-1943"
-version: "1"
-date-released: "2026-12-17"
+version: "v2"
+date-released: "2026-12-23"
 repository-code: "https://github.com/david44hello/paper_ballisticity-finite-range-rwre"
 license: "Apache-2.0"
 preferred-citation:

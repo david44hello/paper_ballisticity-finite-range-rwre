@@ -41,20 +41,24 @@
 
 \title[The Ballisticity Conjecture for Finite-Range-Dependent RWRE]{The Ballisticity Conjecture Holds\\ for Finite-Range-Dependent Random Walks\\ in Random Environments}
 \author{Dave Goel}
-\dedicatory{\normalfont\footnotesize First version: December 14, 2026. This version: December 17, 2026.}
+\dedicatory{\normalfont\small \href{https://doi.org/10.5281/zenodo.25324413}{December 14, 2026}\textsuperscript{\normalfont 1} \textperiodcentered{} \href{https://mathpreprints.org/VHDBT.VGTYX}{mathpreprints.org/VHDBT.VGTYX}}
 \subjclass[2020]{Primary 60K37; Secondary 60F17, 60G50, 82C41}
 \keywords{random walk in random environment, finite-range dependence, ballisticity conjecture, directional transience, functional CLT}
 
 \begin{document}
 
 \begin{abstract}
-We prove that Sznitman's ballisticity conjecture, recently resolved for i.i.d.\ environments, also holds for nearest-neighbor random walks $(X_n)$ in stationary, ergodic, uniformly elliptic, finite-range-dependent random environments on $\mathbb{Z}^d$ for all $d \ge 2$ and every dependence range $R \ge 0$, where we assume no Kalikow, Markovian, Gibbs, or a priori slab-exit condition. When the walk is almost surely transient in a fixed nonzero direction $\ell$, we show that there is a deterministic velocity $v \in \mathbb{R}^d$ with $v \cdot \ell > 0$ such that $X_n / n \to v$ almost surely under the annealed law. In dimensions $d \ge 3$ we combine this result with the finite-range directional zero--one law, so that positive probability of transience along $\ell$ already forces ballisticity and the set of escape directions is the open hemisphere $\{u \in S^{d-1} : v \cdot u > 0\}$. For all $d \ge 2$ we also prove superpolynomial regeneration tails, finiteness of all positive regeneration moments, the polynomial slab-exit condition of every order across the velocity hemisphere, and a self-contained annealed functional central limit theorem whose limiting covariance is nondegenerate. Elementary steps of the proofs are verified in Lean.\footnotemark
+We prove that Sznitman's ballisticity conjecture, recently resolved for i.i.d.\ environments, also holds for nearest-neighbor random walks $(X_n)$ in stationary, ergodic, uniformly elliptic, finite-range-dependent random environments on $\mathbb{Z}^d$ for all $d \ge 2$ and every dependence range $R \ge 0$, where we assume no Kalikow, Markovian, Gibbs, or a priori slab-exit condition. When the walk is almost surely transient in a fixed nonzero direction $\ell$, we show that there is a deterministic velocity $v \in \mathbb{R}^d$ with $v \cdot \ell > 0$ such that $X_n / n \to v$ almost surely under the annealed law. In dimensions $d \ge 3$ we combine this result with the finite-range directional zero--one law, so that positive probability of transience along $\ell$ already forces ballisticity and the set of escape directions is the open hemisphere $\{u \in S^{d-1} : v \cdot u > 0\}$. For all $d \ge 2$ we also prove superpolynomial regeneration tails, finiteness of all positive regeneration moments, the polynomial slab-exit condition of every order across the velocity hemisphere, and a self-contained annealed functional central limit theorem whose limiting covariance is nondegenerate.\footnotemark[2]
 \end{abstract}
 
 \maketitle
-\setcounter{footnote}{1}
-\footnotetext[1]{In Lean~4 we verify the following steps of the proofs: Theorem~1.2 from Theorem~1.1 and the zero--one law of~\cite[Theorem~1.1]{Ope26b}, the ballisticity step of Proposition~2.5 from the regeneration structure, duration tail, and limiting ray of Corollary~2.3, and Theorem~1.3(2) along with the moments in Theorem~1.3(1) from the regeneration structure and the tails in Theorem~1.3(1). We also verify strict positivity of the block covariance in Theorem~1.3(3) given the moment and support hypotheses, the inverse moment~(2.5) from the geometric small-value bound, the mean-width bounds in~(3.6) from the renewal estimates, the entropy and fresh-field steps of Lemma~8.2, and Proposition~8.6 from~(8.10) and~(8.11). Theorems~1.1--1.3 as wholes, the crossing estimate~(2.6), and the functional central limit theorem are not formalized. Checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32. Lean source: \url{https://github.com/david44hello/paper_ballisticity-finite-range-rwre/tree/v1/lean}}
-
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_ballisticity-finite-range-rwre/tree/main/timestamps}{timestamp proofs} on GitHub):
+\begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]\raggedright
+\item \textbf{2026-12-17, 10:41 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25324413}{doi:10.5281/zenodo.25324413} (latest \href{https://doi.org/10.5281/zenodo.25324412}{25324412}) $\cdot$ \href{https://github.com/david44hello/paper_ballisticity-finite-range-rwre/tree/v1}{GitHub v1} $\cdot$ \href{https://hexagonmath.org/2612.03647}{Hexagon 2612.03647}
+\item \textbf{2026-12-23, 02:13 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25549159}{doi:10.5281/zenodo.25549159} $\cdot$ \href{https://github.com/david44hello/paper_ballisticity-finite-range-rwre/tree/v2}{GitHub v2}
+\end{itemize}}
+\footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_ballisticity-finite-range-rwre/tree/v1/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32). 5 of 18 checked statements are proved unconditionally (the parameter check in Remark~1.4, the event test of Section~8, the extension and projection step of Lemma~8.2, and two tail-cut steps of Proposition~8.6), and 13 (including Theorem~1.2, the speed in Proposition~2.5, parts of Theorem~1.3, and steps of Lemmas~2.4, 3.2, and~8.2 and Proposition~8.6) are proved from the zero--one law~\cite{Ope26b}, Rosenthal's inequality, Theorem~1.1 for Theorem~1.2, and properties of the walk and its environment that this paper proves by hand or takes from cited work~\cite{Ope26b}, such as the regeneration structure and the tail bounds, passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). Theorem~1.1, Theorem~1.2, and Theorem~1.3 are not formalized as stated. The crossing estimate of Section~2.4 and the functional central limit theorem in Theorem~1.3 are not formalized in Lean.}
+\setcounter{footnote}{2}
 
 \begin{figure}[t!]
 \centering
@@ -1591,7 +1595,7 @@ Now we fix $D^*$ and let $L_{\mathrm{tail}} \to \infty$. Since $j_{L_{\mathrm{ta
 \end{proof}
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness.
 
 
 \begin{thebibliography}{99}

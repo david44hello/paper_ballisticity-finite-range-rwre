@@ -1,10 +1,12 @@
 # The Ballisticity Conjecture Holds for Finite-Range-Dependent Random Walks in Random Environments
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v1` (December 17, 2026)  
+**Version:** v2  
+**Permanent record:** https://mathpreprints.org/VHDBT.VGTYX  
+**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25549159  
 **Preprint (Zenodo Concept DOI):** [10.5281/zenodo.25324412](https://doi.org/10.5281/zenodo.25324412) ([v1 record `10.5281/zenodo.25324413`](https://zenodo.org/records/25324413))
 
-This repository contains the frozen manuscript (`v1`), public LaTeX source with figures, and Lean 4 formalization companion (`lean/` and `comparator/`) for *The Ballisticity Conjecture Holds for Finite-Range-Dependent Random Walks in Random Environments*.
+This repository contains the frozen manuscript (`v2`), public LaTeX source with figures, and Lean 4 formalization companion (`lean/` and `comparator/`) for *The Ballisticity Conjecture Holds for Finite-Range-Dependent Random Walks in Random Environments*.
 
 ## Summary
 
@@ -14,17 +16,19 @@ We prove that Sznitman's ballisticity conjecture, recently resolved for i.i.d. e
 
 | Path | Description |
 | --- | --- |
-| `paper/ballisticity_finite_range_rwre_v1.pdf` | Frozen `v1` manuscript PDF (52 pages) |
-| `paper/ballisticity_finite_range_rwre.tex` | Public LaTeX source for `v1` |
+| `paper/ballisticity_finite_range_rwre_v2.pdf` | Frozen `v2` manuscript PDF (52 pages) |
+| `paper/ballisticity_finite_range_rwre.tex` | Public LaTeX source for `v2` |
 | `paper/fig1_frd_ballisticity_landscape.pdf` | Figure 1 vector PDF |
 | `paper/fig2_frd_mechanisms.pdf` | Figure 2 vector PDF |
-| `lean/` | Pure-Mathlib Lean 4 (`v4.35.0`) formalization (`FrdBallisticity`, `16` unconditional `PROVED` + `2` conditional `PROVED GIVEN` = `18` mapped declarations across `25` `.lean` files, `0` custom axioms) |
+| `lean/` | Pure-Mathlib Lean 4 (`v4.35.0`) formalization (`FrdBallisticity`, `18` checked statements) |
 | `comparator/` | Sandboxed `lake comparator` challenge file (`Challenge.lean`), configuration (`comparator.json`), and verification guide (`nanoda 0.4.32`) |
 | `SHA256SUMS` | SHA-256 checksums for the manuscript, source, figures, repository metadata, and frozen statement digest |
 
-## Lean 4 Verification Scope
+## Lean 4 Verification
 
-- **Scope (`16` unconditional `PROVED` + `2` conditional `PROVED GIVEN` = `18` mapped declarations, `0` custom axioms; Theorems 1.1–1.3 as wholes, crossing estimate (2.6), and annealed FCLT kept in paper):** We verify in Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) and check with `lake comparator` using `nanoda 0.4.32` the following steps of the proofs: Theorem 1.2 from Theorem 1.1 and the finite-range directional zero–one law; the ballisticity step of Proposition 2.5 from the regeneration structure, duration tail, and limiting ray of Corollary 2.3; Theorem 1.3(2) (both from Rosenthal's inequality and unconditionally from i.i.d. regeneration blocks) along with the moments in Theorem 1.3(1) from the regeneration tails; strict positivity of the block covariance in Theorem 1.3(3) given the moment and support hypotheses; the inverse moment (2.5) of Lemma 2.4; the mean-width bounds in (3.6) of Lemma 3.2; the entropy and fresh-field steps of Lemma 8.2; Proposition 8.6 from (8.10) and (8.11); and the parameter check of Remark 1.4. Theorems 1.1–1.3 as wholes, the crossing estimate (2.6), and the functional central limit theorem remain outside the formalization. See [`lean/README.md`](lean/README.md), [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv), [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md), and [`comparator/README.md`](comparator/README.md) for verification instructions and theorem-by-theorem mappings.
+Lean 4 source: https://github.com/david44hello/paper_ballisticity-finite-range-rwre/tree/v1/lean (checked with `lake comparator` using `nanoda` 0.4.32). 5 of 18 checked statements are proved unconditionally (the parameter check in Remark 1.4, the event test of Section 8, the extension and projection step of Lemma 8.2, and two tail-cut steps of Proposition 8.6), and 13 (including Theorem 1.2, the speed in Proposition 2.5, parts of Theorem 1.3, and steps of Lemmas 2.4, 3.2, and 8.2 and Proposition 8.6) are proved from the zero–one law, Rosenthal's inequality, Theorem 1.1 for Theorem 1.2, and properties of the walk and its environment that this paper proves by hand or takes from cited work, such as the regeneration structure and the tail bounds, passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). Theorem 1.1, Theorem 1.2, and Theorem 1.3 are not formalized as stated. The crossing estimate of Section 2.4 and the functional central limit theorem in Theorem 1.3 are not formalized in Lean.
+
+See [`lean/README.md`](lean/README.md) and [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv) for each statement and its hypotheses.
 
 ## How to Verify
 
